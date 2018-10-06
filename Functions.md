@@ -45,5 +45,6 @@
 
 ## Extras
 * deleteMultiplePatterns( wKeyPatterns )
+* previousInCircularList( wKey )
 * nextInCircularList( wKey )
 * setAddArrayWithFilter( wDestinationKey , wFilterSetKey , wArray )
