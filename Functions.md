@@ -24,6 +24,8 @@
 * listGetByIndex( wKey , wIndex )
 * listSetFromArray( wKey , wArray )
 * listSetFromArrayBeginning( wKey , wArray )
+* listLPOP( wKey )
+* listLPUSH( wKey , wValue )
 * listRPOP( wKey )
 * listRPUSH( wKey , wValue )
 
