@@ -32,6 +32,7 @@
 ## Sets
 * setGetFull( wKey )
 * setLength( wKey )
+* setIsMember( wSetKey , wMemberKey )
 * setAdd( wKey , wValue )
 * setRemove( wKey , wValue )
 * setRemoveMatching( wSetKey , wMatchKey )
